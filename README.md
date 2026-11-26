@@ -1,190 +1,209 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Siddhesh%20Chaudhari&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20%E2%80%A2%20AI%20Apps%20%E2%80%A2%20DevOps-minded&descAlignY=55&descSize=18" width="100%"/>
-</div>
-
+<!-- ═══════════════════════════  HERO  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=I+ship+production-grade+full-stack+systems.;AI-powered+apps+with+LangGraph+%2B+LLMs.;Docker%2C+Redis%2C+queues+%E2%80%94+built+to+scale.;300%2B+DSA+problems+crushed+in+C%2B%2B.;Open+for+freelance+%26+full-time+roles." alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3460,100:00D9FF&height=230&section=header&text=Siddhesh%20Chaudhari&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%40%20LTM%20%20%E2%80%A2%20%20Java%20Full%20Stack&descSize=20&descAlignY=60" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=flat-square&logo=googlechrome&logoColor=white)](https://siddhesh-chaudhari.web.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/siddhesh-chaudhari1/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-300%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/siddhesh_chaudharii)
-[![Email](https://img.shields.io/badge/Email-Hire_Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:siddheshavic67@gmail.com)
-[![Medium](https://img.shields.io/badge/Medium-Read-12100E?style=flat-square&logo=medium)](https://medium.com/@siddheshavic67)
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=620&lines=Building+secure%2C+scalable+systems+with+Spring+Boot.;Kafka+events+%E2%80%A2+Redis+caching+%E2%80%A2+Angular+frontends.;Led+a+7-member+team+to+ship+GridPulse." alt="typing"/>
+
+<br/>
+
+<a href="https://siddhesh-chaudhari.web.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D9FF"/></a>
+<a href="https://linkedin.com/in/siddhesh-chaudhari1/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/></a>
+<a href="https://leetcode.com/siddhesh_chaudharii"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=00D9FF"/></a>
+<a href="https://medium.com/@siddheshavic67"><img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00D9FF"/></a>
+<a href="mailto:siddheshavic67@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/></a>
+
+<br/><br/>
+
+<i>“First, solve the problem. Then, write the code.”</i>
 
 </div>
 
-## ⚡ The 10-Second Pitch
+<br/>
 
-```text
-┌──────────────────────────────────────────────────────────────────────┐
-│  1.5+ yrs production experience  →  GeeksforGeeks · Itihaasa         │
-│  Impact shipped                  →  20% latency cut · 25% perf gain  │
-│  Problem solving                 →  300+ DSA problems (C++)          │
-│  Academics                       →  B.E. AI & DS — CGPA 9.0/10       │
-│  Builds                          →  AI apps · EdTech · Realtime APIs │
-│  Also                            →  Available for freelance projects │
-└──────────────────────────────────────────────────────────────────────┘
-```
+<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
+<h2 align="center">👋 About Me</h2>
 
----
+<div align="center">
 
-## 🚀 Flagship Projects — Built, Shipped, Documented
+I'm a **Software Engineer at LTM**, building end-to-end applications with **Java, Spring Boot, Angular and MySQL**.<br/>
+Before that, I spent **4 years shipping on the web** — MERN, MEAN and AI-powered apps.<br/>
+I care about **clean code, solid architecture and systems that work beyond the demo.**
 
-> Not tutorials. Each of these is architected, containerized where it matters, and documented like a product.
+<br/>
 
-### 🎓 [StudyNotion](https://github.com/Siddhesh672004/StudyNotion) — Production-Grade EdTech Platform
-**[▶ Live Demo](https://study-notion-ten-omega.vercel.app)**
+| 🎯 Now | 🧑‍✈️ Leadership | ⚡ Impact | 🧠 Problem Solving |
+|:---:|:---:|:---:|:---:|
+| Java Full Stack<br/>@ LTM | Led a team of<br/>**7 engineers** | **20%** latency cut<br/>**25%** UI perf gain | **300+**<br/>DSA problems |
 
-A full course marketplace: create, sell, and learn from online courses.
+</div>
 
-`React 18` `Redux Toolkit` `TanStack Query` `Express 5` `MongoDB` `Zod` `Docker Compose` `Jest` `Razorpay` `JWT + OTP (MFA)`
+<br/>
 
-- Secure REST APIs with **Multi-Factor Authentication** (JWT + OTP) and Razorpay payment flows
-- Automated enrollment email workflows; response times tuned for concurrent load
-- Dockerized stack with test coverage via Jest — built like software, not a demo
+<!-- ═══════════════════════════  CURRENT WORK  ═══════════════════════════ -->
+<h2 align="center">🏁 What I'm Building Now</h2>
 
-### 🤖 [PortfolioGen](https://github.com/Siddhesh672004/Portfolio-Gen-Deployment-2) — AI Resume-to-Portfolio Generator
-**[▶ Live](https://siddhesh-chaudhari.web.app/)** · Upload a resume → pick a template → live portfolio deployed to Netlify in one click.
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-`React` `TypeScript` `Node.js` `MongoDB Atlas` `Groq Llama 3.3 70B` `Netlify OAuth` `Cloudinary` `LaTeX PDF`
+<h3 align="center">🏎️ GridPulse</h3>
+<p align="center"><sub><b>MOTORSPORT BOOKING & RACE CONTROL · TEAM OF 7 · TEAM LEAD</b></sub></p>
 
-- LLM-powered resume parsing → structured portfolio data → **one-click Netlify deployment with custom DNS**
-- Cut manual portfolio setup time by **80%**; OAuth 2.0 + encrypted session management
-- Even generates a polished LaTeX PDF resume from the same data
+- 🧑‍✈️ Led **7 engineers** across modules, reviews & demos
+- 🔀 **Kafka** events decouple booking & payments
+- ⚡ **Redis** caching for hot track & session data
+- 🔐 **JWT + RBAC** across 3 user roles
+- 💳 **Razorpay** payments & refunds, fully transactional
 
-### 🎙️ [InterviewCoach](https://github.com/Siddhesh672004/InterviewCoach) — Adaptive AI Mock Interviewer
-A voice-enabled interviewer that adapts to *your* resume, *your* target job, and how you actually answer.
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,angular,kafka,redis,mysql&perline=6" height="34"/>
+</p>
 
-`FastAPI` `LangGraph` `Groq Llama 3.3 70B` `React + Vite` `Web Speech API`
+</td>
+<td width="50%" valign="top">
 
-- **LangGraph state machine** drives adaptive questioning — difficulty shifts with your answers
-- Full voice loop via Web Speech API; resilience and error-handling layers documented
-- Multiple interview modes with structured feedback at the end
+<h3 align="center">🎬 Movie Booking App</h3>
+<p align="center"><sub><b>FULL-STACK BOOKING PLATFORM · SOLO BUILD</b></sub></p>
 
-### 🛡️ [Rakshak — Safe Routes API](https://github.com/Siddhesh672004/safe-routes) — Safety-Aware Routing Engine
-Finds the *safest* route, not just the fastest one.
+- 👤 Designed & built **end to end, independently**
+- 🛑 **Zero overbooking** via server-side seat checks
+- 🧮 Prices computed on server — **no client tampering**
+- 🛡️ Angular guards → JWT filter → layered backend
+- 💳 **Razorpay** order + signature verification
 
-`Python` `FastAPI` `Geospatial Analysis` `REST`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,angular,mysql,ts,git&perline=6" height="34"/>
+</p>
 
-- Custom **multi-parameter safety scoring engine**: crime density, road isolation, night-time risk, distance exposure
-- Serves multi-route alternatives to an Android client — production-ready architecture
-
-### 🔐 [Auth-App](https://github.com/Siddhesh672004/Auth-App) — Full-Stack Task Manager with Hardened Auth
-`Next.js 14 (App Router)` `Express` `TypeScript` `MongoDB` `JWT Access + Refresh` `Swagger` `Helmet` `Rate Limiting`
-
-- Access + refresh token rotation with httpOnly cookies, role-based access control
-- Swagger-documented API, rate limiting, bcrypt, request validation — security as a default, not an afterthought
-
-### 🔥 [LPG Gas Booking System](https://github.com/Siddhesh672004/mernauth) — End-to-End MERN Product
-Complete booking platform with admin management, user auth, and documented database schema + API endpoints.
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>📂 More builds worth a look…</b></summary>
+<summary align="center"><b>🔎 See GridPulse architecture</b></summary>
+<br/>
 
-| Repo | What it is | Stack |
-|---|---|---|
-| [Reimbursement-Management](https://github.com/Siddhesh672004/Reimbursement-Management) | Expense reimbursement workflow system | TypeScript |
-| [Breeze-Travel](https://github.com/Siddhesh672004/Breeze-Travel) | Travel booking experience | React, Node |
-| [real-estate](https://github.com/Siddhesh672004/real-estate) | Responsive property explorer with filters | React, Tailwind |
-| [firechat-vue](https://github.com/Siddhesh672004/firechat-vue) | Realtime chat | Vue, Firebase |
-| [Blog-App](https://github.com/Siddhesh672004/Blog-App) | Full-stack blogging platform | MERN |
-| [browser-extension](https://github.com/Siddhesh672004/browser-extension) | Custom Chrome extension | JavaScript |
+```mermaid
+flowchart LR
+    U[Angular UI] -->|JWT| S[Spring Security]
+    S --> B[Booking]
+    S --> T[Tracks & Sessions]
+    B -- events --> K[(Kafka)]
+    K --> P[Payments · Razorpay]
+    T <--> R[(Redis)]
+    B --> D[(MySQL)]
+    P --> D
+```
 
 </details>
 
----
+<br/>
 
-## 🧠 DSA — Where the Fundamentals Live
+<!-- ═══════════════════════════  TECH  ═══════════════════════════ -->
+<h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
 
-**300+ problems solved · Primary weapon: C++**
+<sub><b>CURRENT FOCUS</b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,angular,mysql,kafka,redis,maven,postman&perline=8"/>
 
-| Repo | What's inside |
-|---|---|
-| [Leetcode-Top-150](https://github.com/Siddhesh672004/Leetcode-Top-150) | The interview-classic 150, auto-organized by topic — arrays, DP, graphs, backtracking (yes, including Trapping Rain Water & N-Queens) |
-| [DSA](https://github.com/Siddhesh672004/DSA) | Core data structures & algorithms implementations in C++ |
-| [SQL-Top-50-Leetcode](https://github.com/Siddhesh672004/SQL-Top-50-Letcode) | LeetCode's Top 50 SQL — because backend devs should speak fluent SQL |
+<br/><br/>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/siddhesh_chaudharii?theme=dark&font=Noto%20Sans&ext=activity)
+<sub><b>ALSO FLUENT IN</b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,ts,js,py,fastapi,php,cpp,tailwind,docker,git&perline=14"/>
+
+<br/><br/>
+
+<sub><b>EXPLORING</b> · System Design · GCP · Jenkins CI/CD</sub>
 
 </div>
 
----
+<br/>
 
-## 💼 Experience
-
-```diff
-+ Full Stack Developer Intern — GeeksforGeeks (Aug–Dec 2024, Onsite)
-  → Cut page-load latency 20% by profiling render & REST-API bottlenecks
-  → Shipped versioned RESTful APIs over MongoDB with consistent CRUD semantics
-
-+ Frontend & Backend Developer Intern — Itihaasa (Oct 2023 – Jun 2024, ~1 yr)
-  → Backend automation for notification pipelines & data workflows
-  → React UIs that improved platform performance 25%
-```
-
----
-
-## 🛠️ Arsenal
-
-| | |
-|---|---|
-| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-realtime-4353FF?style=flat-square) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **AI / LLM** | ![LangGraph](https://img.shields.io/badge/LangGraph-state_machines-1C3C3C?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-Llama_3.3_70B-F55036?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-8A2BE2?style=flat-square) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Compose-multi--service-2496ED?style=flat-square&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
-| **Security** | ![JWT](https://img.shields.io/badge/JWT-access%2Brefresh-000000?style=flat-square&logo=jsonwebtokens) ![OAuth2](https://img.shields.io/badge/OAuth_2.0-4285F4?style=flat-square) ![MFA](https://img.shields.io/badge/MFA%2FOTP-enabled-success?style=flat-square) ![Razorpay](https://img.shields.io/badge/Razorpay-payments-0C2451?style=flat-square) |
-
----
-
-## 📊 The Numbers Don't Lie
+<!-- ═══════════════════════════  EARLIER WORK  ═══════════════════════════ -->
+<h2 align="center">🚀 Earlier Builds</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Siddhesh672004&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" height="170" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhesh672004&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" height="170" alt="Top Languages"/>
+| | Project | What it does |
+|:---:|:---|:---|
+| 🎓 | [**StudyNotion**](https://github.com/Siddhesh672004/StudyNotion) · [live](https://study-notion-ten-omega.vercel.app) | EdTech marketplace — MFA, Razorpay, Docker, Jest |
+| 🤖 | [**PortfolioGen**](https://github.com/Siddhesh672004/Portfolio-Gen-Deployment-2) · [live](https://siddhesh-chaudhari.web.app/) | AI resume → live portfolio, **80% faster setup** |
+| 🎙️ | [**InterviewCoach**](https://github.com/Siddhesh672004/InterviewCoach) | Adaptive AI interviewer on LangGraph, with voice |
+| 🛡️ | [**Rakshak**](https://github.com/Siddhesh672004/safe-routes) | Finds the *safest* route, not just the fastest |
+| 🔐 | [**Auth-App**](https://github.com/Siddhesh672004/Auth-App) | Hardened auth — token rotation, rate limits, Swagger |
 
-<img src="https://streak-stats.demolab.com?user=Siddhesh672004&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&t=1750700000" alt="Streak"/>
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Siddhesh672004&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF" width="96%" alt="Contribution Graph"/>
+[LPG Gas Booking](https://github.com/Siddhesh672004/mernauth) ·
+[Reimbursement](https://github.com/Siddhesh672004/Reimbursement-Management) ·
+[Breeze Travel](https://github.com/Siddhesh672004/Breeze-Travel) ·
+[Real Estate](https://github.com/Siddhesh672004/real-estate) ·
+[FireChat](https://github.com/Siddhesh672004/firechat-vue) ·
+[Blog App](https://github.com/Siddhesh672004/Blog-App) ·
+[Browser Extension](https://github.com/Siddhesh672004/browser-extension) ·
+[LeetCode 150](https://github.com/Siddhesh672004/Leetcode-Top-150) ·
+[DSA](https://github.com/Siddhesh672004/DSA) ·
+[SQL 50](https://github.com/Siddhesh672004/SQL-Top-50-Letcode)
+
+</details>
 
 </div>
 
----
+<br/>
 
-## 🏆 Recognition
-
-- 🥇 **Smart India Hackathon** — Institute-level shortlist, **two consecutive years** (2023 & 2024)
-- 🏅 **Top 5** — Codement Hackathon
-- 🎨 **Best Web Designer** — Sumago Infotech (Aug 2022)
-- 🎓 **CGPA 9.0/10** — B.E. AI & Data Science · **87.49%** — Diploma in Computer Engineering
-- ✍️ Technical writer on [Medium](https://medium.com/@siddheshavic67) · Ex-Intern @ **GeeksforGeeks**
-
----
-
-## 🤝 Let's Build Something
-
-💼 **Freelance?** I take on full-stack builds, AI integrations, dashboards, and API work — from spec to deployed product.
-🎯 **Hiring?** I'm targeting Software Engineering / SRE-leaning roles where reliability and shipping matter.
+<!-- ═══════════════════════════  JOURNEY  ═══════════════════════════ -->
+<h2 align="center">💼 Journey</h2>
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/siddheshavic67@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddheshavic67@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://siddhesh-chaudhari.web.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/siddhesh-chaudhari1/)
-
-📍 Pune, Maharashtra, India
-
-<img src="https://komarev.com/ghpvc/?username=Siddhesh672004&label=Profile%20Views&color=00D9FF&style=flat-square"/>
-
-*"First, solve the problem. Then, write the code."*
+| | Role | Highlight |
+|:---:|:---|:---|
+| 🟢 | **Software Engineer** · LTM · *2026 – now* | Java Full Stack · led 7-member team |
+| ⚪ | Full Stack Intern · GeeksforGeeks · *2024* | Cut page-load latency **20%** |
+| ⚪ | Frontend & Backend Intern · Itihaasa · *2023–24* | React UIs, **+25%** performance |
+| ⚪ | Web Developer · Sumago Infotech · *2022* | **Best Web Designer** award |
 
 </div>
 
+<br/>
+
+<!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
+<h2 align="center">📊 GitHub Snapshot</h2>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Siddhesh672004&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhesh672004&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" height="165"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=Siddhesh672004&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" height="165"/>
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════  RECOGNITION  ═══════════════════════════ -->
+<h2 align="center">🏆 Recognition</h2>
+
+<div align="center">
+
+**Top 25** · Odoo Hackathon 2026 &nbsp;•&nbsp; **SIH Shortlist** · 2023 & 2024 &nbsp;•&nbsp; **Top 5** · Codement Hackathon<br/>
+**Best Web Designer** · Sumago Infotech &nbsp;•&nbsp; **B.E. AI & DS** · CGPA 9.25
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
+<div align="center">
+
+### 🤝 Open to Java Full Stack & Backend roles
+
+<a href="mailto:siddheshavic67@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-siddheshavic67@gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
+
+<sub>📍 Pune, India</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0F3460,100:0D1117&height=110&section=footer" width="100%"/>
+
 </div>
